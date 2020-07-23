@@ -1,4 +1,4 @@
-This is the note for Numpy section of the course #introduction to python#.
+_This is the note for Numpy section of the course #introduction to python#._
 
 - Numpy stands for: Numeric Python  
 - Alternative to Python List: Numpy Array  
@@ -89,7 +89,7 @@ print(type(np_baseball))
 # Print out the shape of np_baseball
 print(np_baseball.shape)
 ```
-_Output _
+_Output_
 ```
 <script.py> output:
     <class 'numpy.ndarray'>
