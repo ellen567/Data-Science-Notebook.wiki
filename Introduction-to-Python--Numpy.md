@@ -1,0 +1,1 @@
+This is the note for Numpy section of the course #introduction to python#.
