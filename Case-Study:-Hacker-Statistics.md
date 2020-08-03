@@ -103,3 +103,4 @@ plt.hist(ends)
 plt.show()
 ```
 
+![](https://github.com/ellen567/picEllen/blob/master/img/casestudy2.png)
