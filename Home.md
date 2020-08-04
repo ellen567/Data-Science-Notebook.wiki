@@ -6,3 +6,5 @@ Intermediate Python
 01 [Matplotlib](https://github.com/ellen567/Data-Science-Notebook/wiki/Matplotlib)
 02 [Dictionary](https://github.com/ellen567/Data-Science-Notebook/wiki/Dictionary) & [Pandas](https://github.com/ellen567/Data-Science-Notebook/wiki/Pandas)
 03 [Logic, Control Flow and Filtering](https://github.com/ellen567/Data-Science-Notebook/wiki/Logic,-Control-Flow-and-Filtering)
+04 [Loops](https://github.com/ellen567/Data-Science-Notebook/wiki/Loops) 
+05 [Case Study: Hacker Statistics](https://github.com/ellen567/Data-Science-Notebook/wiki/Case-Study:-Hacker-Statistics)
