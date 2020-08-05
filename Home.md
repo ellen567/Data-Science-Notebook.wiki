@@ -9,5 +9,5 @@ Intermediate Python
 04 [Loops](https://github.com/ellen567/Data-Science-Notebook/wiki/Loops) 
 05 [Case Study: Hacker Statistics](https://github.com/ellen567/Data-Science-Notebook/wiki/Case-Study:-Hacker-Statistics)  
 Data Manipulation with pandas
-01
+01 [Transforming Data](https://github.com/ellen567/Data-Science-Notebook/wiki/03-01-Transforming-Data)
 02 [Aggregating Data](https://github.com/ellen567/Data-Science-Notebook/wiki/03-02-Aggregating-Data)
