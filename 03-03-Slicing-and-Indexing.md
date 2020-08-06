@@ -107,3 +107,45 @@ print(temperatures.iloc[:,2:4])
 # Use slicing in both directions at once
 print(temperatures.iloc[:5,2:4])
 ```
+
+## Working with pivot table
+- `.loc[]` + slicing is a power combo
+- the axis argument: `dogs_height_by_breed_vs_color.mean(axis = "index")` index is default value, which means 'calculate across rows) , also we can set `axis = "columns"`
+
+```python3
+# Add a year column to temperatures
+# You can access the components of a date (year, month and day) using code of the form dataframe["column"].dt.component. 
+# For example, the month component is dataframe["column"].dt.month, and the year component is 
+# dataframe["column"].dt.year.
+temperatures["year"] = temperatures["date"].dt.year
+
+# Pivot avg_temp_c by country and city vs year
+temp_by_country_city_vs_year = temperatures.pivot_table(values="avg_temp_c",index=["country","city"],columns="year")
+
+# See the result
+print(temp_by_country_city_vs_year)
+
+# Subset for Egypt to India
+print(temp_by_country_city_vs_year.loc["Egypt":"India"])
+
+# Subset for Egypt, Cairo to India, Delhi
+print(temp_by_country_city_vs_year.loc[("Egypt","Cairo"):("India","Delhi")])
+
+# Subset in both directions at once
+print(temp_by_country_city_vs_year.loc[("Egypt","Cairo"):("India","Delhi"),"2005":"2010"])
+
+```
+
+```python3
+# Get the worldwide mean temp by year
+mean_temp_by_year = temp_by_country_city_vs_year.mean()
+
+# Filter for the year that had the highest mean temp
+print(mean_temp_by_year[mean_temp_by_year == mean_temp_by_year.max()])
+
+# Get the mean temp by city
+mean_temp_by_city = temp_by_country_city_vs_year.mean(axis = "columns")
+
+# Filter for the city that had the lowest mean temp
+print(mean_temp_by_city[mean_temp_by_city == mean_temp_by_city.min()])
+```
