@@ -138,6 +138,7 @@ print(temp_by_country_city_vs_year.loc[("Egypt","Cairo"):("India","Delhi"),"2005
 
 ```python3
 # Get the worldwide mean temp by year
+# means are calculated for each year, across cities (index) 
 mean_temp_by_year = temp_by_country_city_vs_year.mean()
 
 # Filter for the year that had the highest mean temp
