@@ -1,6 +1,6 @@
 ## Visualizing data
 - Histogram `df["columns"].hist()`
-- Bar plots `(pandas series.plot(kind="bar"，title=""）`
+- Bar plots `(pandas series).plot(kind="bar"，title=""）`
 - Line Plots
 - Scatter plots `dog_pack.plot(x="height_cm", y="weight_kg", kind="scatter")`
 - Layering Plot
