@@ -290,3 +290,85 @@ Edition
 24     2004  GRE
 25     2008  CHN
 ```
+### Reshaping for analysis
+reshape fraction_change
+```python3
+# Import pandas
+import pandas as pd
+
+# Reshape fractions_change: reshaped
+reshaped = pd.melt(fractions_change, id_vars='Edition',value_name='Change')
+
+# Print reshaped.shape and fractions_change.shape
+print(reshaped.shape, fractions_change.shape)
+
+# Extract rows from reshaped where 'NOC' == 'CHN': chn
+chn = reshaped[reshaped['NOC']=='CHN']
+
+# Print last 5 rows of chn with .tail()
+print(chn.tail())
+```
+**output**
+```
+(3588, 3) (26, 139)
+     Edition  NOC     Change
+567     1992  CHN   4.240630
+568     1996  CHN   7.860247
+569     2000  CHN  -3.851278
+570     2004  CHN   0.128863
+571     2008  CHN  13.251332
+```
+
+### Merging to compute influence
+```python3
+# Import pandas
+import pandas as pd
+
+# Merge reshaped and hosts: merged
+merged = pd.merge(reshaped,hosts,how="inner")
+
+# Print first 5 rows of merged
+print(merged.head())
+
+# Set Index of merged and sort it: influence
+influence = merged.set_index('Edition').sort_index()
+
+# Print first 5 rows of influence
+print(influence.head())
+```
+**output**
+```
+   Edition  NOC     Change
+0     1956  AUS  54.615063
+1     2000  AUS  12.554986
+2     1920  BEL  54.757887
+3     1976  CAN  -2.143977
+4     2008  CHN  13.251332
+         NOC      Change
+Edition                 
+1896     GRE         NaN
+1900     FRA  198.002486
+1904     USA  199.651245
+1908     GBR  134.489218
+1912     SWE   71.896226
+```
+### Plotting influence of host country
+```python3
+# Import pyplot
+import matplotlib.pyplot as plt
+
+# Extract influence['Change']: change
+change = influence['Change']
+
+# Make bar plot of change: ax
+ax = change.plot(kind='bar')
+
+# Customize the plot to improve readability
+ax.set_ylabel("% Change of Host Country Medal Count")
+ax.set_title("Is there a Host Country Advantage?")
+ax.set_xticklabels(editions['City'])
+
+# Display the plot
+plt.show()
+```
+![](https://raw.githubusercontent.com/ellen567/picEllen/master/img/Summer%20Olympics.png)
