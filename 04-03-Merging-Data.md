@@ -155,3 +155,68 @@ print(tx_weather_ffill)
     3 2016-02-08      Cloudy       Rainy
     4 2016-03-01      Cloudy       Sunny
 ```
+
+## Using merge_asof()
+- Similar to `pd.merge_ordered()`, the `pd.merge_asof()` function will also merge values in order using the on column, but for each row in the left DataFrame, only rows from the right DataFrame whose 'on' column values are less than the left value will be kept.
+```python3
+oil
+        Date  Price
+0 1970-01-01   3.35
+1 1970-02-01   3.35
+2 1970-03-01   3.35
+3 1970-04-01   3.35
+4 1970-05-01   3.35
+
+auto
+    mpg  cyl  displ   hp  weight  accel         yr origin                       name
+0  18.0    8  307.0  130    3504   12.0 1970-01-01     US  chevrolet chevelle malibu
+1  15.0    8  350.0  165    3693   11.5 1970-01-01     US          buick skylark 320
+2  18.0    8  318.0  150    3436   11.0 1970-01-01     US         plymouth satellite
+3  16.0    8  304.0  150    3433   12.0 1970-01-01     US              amc rebel sst
+4  17.0    8  302.0  140    3449   10.5 1970-01-01     US                ford torino
+
+# Merge auto and oil: merged
+merged = pd.merge_asof(auto,oil,left_on='yr',right_on='Date')
+
+# Print the tail of merged
+print(merged.tail())
+
+      mpg  cyl  displ  hp  weight  ...         yr  origin             name       Date  Price
+387  27.0    4  140.0  86    2790  ... 1982-01-01      US  ford mustang gl 1982-01-01  33.85
+388  44.0    4   97.0  52    2130  ... 1982-01-01  Europe        vw pickup 1982-01-01  33.85
+389  32.0    4  135.0  84    2295  ... 1982-01-01      US    dodge rampage 1982-01-01  33.85
+390  28.0    4  120.0  79    2625  ... 1982-01-01      US      ford ranger 1982-01-01  33.85
+391  31.0    4  119.0  82    2720  ... 1982-01-01      US       chevy s-10 1982-01-01  33.85
+
+[5 rows x 11 columns]
+
+# Resample merged: yearly
+yearly = merged.resample('A',on='Date')[['mpg','Price']].mean()
+
+# Print yearly
+print(yearly)
+
+                 mpg  Price
+Date                        
+1970-12-31  17.689655   3.35
+1971-12-31  21.111111   3.56
+1972-12-31  18.714286   3.56
+1973-12-31  17.100000   3.56
+1974-12-31  22.769231  10.11
+1975-12-31  20.266667  11.16
+1976-12-31  21.573529  11.16
+1977-12-31  23.375000  13.90
+1978-12-31  24.061111  14.85
+1979-12-31  25.093103  14.85
+1980-12-31  33.803704  32.50
+1981-12-31  30.185714  38.00
+1982-12-31  32.000000  33.85
+
+# print yearly.corr()
+print(yearly.corr())
+
+            mpg     Price
+mpg    1.000000  0.948677
+Price  0.948677  1.000000
+
+```
