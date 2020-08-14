@@ -12,4 +12,9 @@ Data Manipulation with pandas
 01 [Transforming Data](https://github.com/ellen567/Data-Science-Notebook/wiki/03-01-Transforming-Data)
 02 [Aggregating Data](https://github.com/ellen567/Data-Science-Notebook/wiki/03-02-Aggregating-Data)
 03 [Slicing and Indexing](https://github.com/ellen567/Data-Science-Notebook/wiki/03-03-Slicing-and-Indexing)
-04 [Creating and Visualizing](https://github.com/ellen567/Data-Science-Notebook/wiki/03-04-Creating-and-Visualizing-DataFrames)
+04 [Creating and Visualizing](https://github.com/ellen567/Data-Science-Notebook/wiki/03-04-Creating-and-Visualizing-DataFrames)  
+Merging DataFrames with pandas
+01 [Preparing Data](https://github.com/ellen567/Data-Science-Notebook/wiki/04-01-Preparing-data)
+02 [Concatenating Data](https://github.com/ellen567/Data-Science-Notebook/wiki/04-02-Concatenating-data)
+03 [Merging Data](https://github.com/ellen567/Data-Science-Notebook/wiki/04-03-Merging-data)
+04 [Case Study](https://github.com/ellen567/Data-Science-Notebook/wiki/04-04-Case-Study---Summer-Olympics)
