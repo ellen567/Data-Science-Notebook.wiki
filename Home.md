@@ -18,3 +18,8 @@ Merging DataFrames with pandas
 02 [Concatenating Data](https://github.com/ellen567/Data-Science-Notebook/wiki/04-02-Concatenating-data)
 03 [Merging Data](https://github.com/ellen567/Data-Science-Notebook/wiki/04-03-Merging-data)
 04 [Case Study](https://github.com/ellen567/Data-Science-Notebook/wiki/04-04-Case-Study---Summer-Olympics)
+Introduction to Data Visualization with Matplotlib
+01 [Introduction to Matplotlib](https://github.com/ellen567/Data-Science-Notebook/wiki/05-01-Introduction-to-Matplotlib)
+02 [Plotting time-series](https://github.com/ellen567/Data-Science-Notebook/wiki/05-02-Plotting-time--series-data)
+03 [Quantitative comparisons and statistical visualizations](https://github.com/ellen567/Data-Science-Notebook/wiki/05-03-Quantitative-comparisons-and-statistical-visualizations)
+04 [Sharing visualizations with others](https://github.com/ellen567/Data-Science-Notebook/wiki/05-04-Sharing-your-visualization-with-others)
