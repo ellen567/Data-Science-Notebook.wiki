@@ -1,24 +1,24 @@
 Welcome to the Data-Science-Notebook wiki!
 
-Introduction to Python:
+1. Introduction to Python:
 01 [Numpy](https://github.com/ellen567/Data-Science-Notebook/wiki/01-01-Introduction-to-Python--Numpy)  
-Intermediate Python
+2. Intermediate Python
 01 [Matplotlib](https://github.com/ellen567/Data-Science-Notebook/wiki/02-01-Matplotlib)
 02 [Dictionary](https://github.com/ellen567/Data-Science-Notebook/wiki/02-02-Dictionary) & [Pandas](https://github.com/ellen567/Data-Science-Notebook/wiki/02-02-Pandas)
 03 [Logic, Control Flow and Filtering](https://github.com/ellen567/Data-Science-Notebook/wiki/02-03-Logic,-Control-Flow-and-Filtering)
 04 [Loops](https://github.com/ellen567/Data-Science-Notebook/wiki/02-04-Loops) 
 05 [Case Study: Hacker Statistics](https://github.com/ellen567/Data-Science-Notebook/wiki/02-05-Case-Study:-Hacker-Statistics)  
-Data Manipulation with pandas
+3. Data Manipulation with pandas  
 01 [Transforming Data](https://github.com/ellen567/Data-Science-Notebook/wiki/03-01-Transforming-Data)
 02 [Aggregating Data](https://github.com/ellen567/Data-Science-Notebook/wiki/03-02-Aggregating-Data)
 03 [Slicing and Indexing](https://github.com/ellen567/Data-Science-Notebook/wiki/03-03-Slicing-and-Indexing)
 04 [Creating and Visualizing](https://github.com/ellen567/Data-Science-Notebook/wiki/03-04-Creating-and-Visualizing-DataFrames)  
-Merging DataFrames with pandas
+4. Merging DataFrames with pandas  
 01 [Preparing Data](https://github.com/ellen567/Data-Science-Notebook/wiki/04-01-Preparing-data)
 02 [Concatenating Data](https://github.com/ellen567/Data-Science-Notebook/wiki/04-02-Concatenating-data)
 03 [Merging Data](https://github.com/ellen567/Data-Science-Notebook/wiki/04-03-Merging-data)
 04 [Case Study](https://github.com/ellen567/Data-Science-Notebook/wiki/04-04-Case-Study---Summer-Olympics)
-Introduction to Data Visualization with Matplotlib
+5. Introduction to Data Visualization with Matplotlib  
 01 [Introduction to Matplotlib](https://github.com/ellen567/Data-Science-Notebook/wiki/05-01-Introduction-to-Matplotlib)
 02 [Plotting time-series](https://github.com/ellen567/Data-Science-Notebook/wiki/05-02-Plotting-time--series-data)
 03 [Quantitative comparisons and statistical visualizations](https://github.com/ellen567/Data-Science-Notebook/wiki/05-03-Quantitative-comparisons-and-statistical-visualizations)
