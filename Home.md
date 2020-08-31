@@ -18,7 +18,7 @@ Welcome to the Data-Science-Notebook wiki!
 02 [Concatenating Data](https://github.com/ellen567/Data-Science-Notebook/wiki/04-02-Concatenating-data)
 03 [Merging Data](https://github.com/ellen567/Data-Science-Notebook/wiki/04-03-Merging-data)
 04 [Case Study](https://github.com/ellen567/Data-Science-Notebook/wiki/04-04-Case-Study---Summer-Olympics)
-5. Joining Data with pandas
+5. Joining Data with pandas  
 01 [Data Merging Basics](https://github.com/ellen567/Data-Science-Notebook/wiki/04a-01-Data-Merging-Basics)
 02 [Merging Tables With Different Join Types](https://github.com/ellen567/Data-Science-Notebook/wiki/04a-02-Merging-Tables-With-Different-Join-Types)
 03 [Advanced Merging and Concatenating](https://github.com/ellen567/Data-Science-Notebook/wiki/04a-03--Advanced-Merging-and-Concatenating)
