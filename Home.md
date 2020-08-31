@@ -18,7 +18,12 @@ Welcome to the Data-Science-Notebook wiki!
 02 [Concatenating Data](https://github.com/ellen567/Data-Science-Notebook/wiki/04-02-Concatenating-data)
 03 [Merging Data](https://github.com/ellen567/Data-Science-Notebook/wiki/04-03-Merging-data)
 04 [Case Study](https://github.com/ellen567/Data-Science-Notebook/wiki/04-04-Case-Study---Summer-Olympics)
-5. Introduction to Data Visualization with Matplotlib  
+5. Joining Data with pandas
+01 [Data Merging Basics](https://github.com/ellen567/Data-Science-Notebook/wiki/04a-01-Data-Merging-Basics)
+02 [Merging Tables With Different Join Types](https://github.com/ellen567/Data-Science-Notebook/wiki/04a-02-Merging-Tables-With-Different-Join-Types)
+03 [Advanced Merging and Concatenating](https://github.com/ellen567/Data-Science-Notebook/wiki/04a-03--Advanced-Merging-and-Concatenating)
+04 [Merging Ordered and Time Series Data](https://github.com/ellen567/Data-Science-Notebook/wiki/04a-04-Merging-Ordered-and-Time-Series-Data)
+6. Introduction to Data Visualization with Matplotlib  
 01 [Introduction to Matplotlib](https://github.com/ellen567/Data-Science-Notebook/wiki/05-01-Introduction-to-Matplotlib)
 02 [Plotting time-series](https://github.com/ellen567/Data-Science-Notebook/wiki/05-02-Plotting-time--series-data)
 03 [Quantitative comparisons and statistical visualizations](https://github.com/ellen567/Data-Science-Notebook/wiki/05-03-Quantitative-comparisons-and-statistical-visualizations)
