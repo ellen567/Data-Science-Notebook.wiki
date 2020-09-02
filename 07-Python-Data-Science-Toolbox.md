@@ -1,4 +1,5 @@
-[01 Writing functions](https://github.com/ellen567/Data-Science-Notebook/wiki/07-Python-Data-Science-Toolbox/#01-writing-functions)
+[01 Writing functions](#01-writing-functions)  
+[02 Default arguments, variable-length arguments and scope](#02-default-arguments,-variable-length-arguments-and-scope)
 
 ## 01 Writing functions
 ### Multiple parameters and return values
