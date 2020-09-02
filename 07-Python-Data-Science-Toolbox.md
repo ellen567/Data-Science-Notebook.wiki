@@ -1,5 +1,9 @@
 [01 Writing functions](#01-writing-functions)  
-[02 Default arguments, variable-length arguments and scope](#02-default-arguments,-variable-length-arguments-and-scope)
+[02 Default arguments, variable-length arguments and scope](#02-default-arguments-variable-length-arguments-and-scope)  
+[03 Lambda functions and error-handling](#03-lambda-functions-and-error-handling)  
+[04 Using iterators in PythonLand](#04--using-iterators-in-pythonland)  
+[05 List comprehensions and generators](#05-list-comprehensions-and-generators)
+
 
 ## 01 Writing functions
 ### Multiple parameters and return values
@@ -210,4 +214,7 @@ def sqrt(x):
     except:
         print('x must be a float or an integer')
 ```
+## 04  Using iterators in PythonLand
 
+
+## 05 List comprehensions and generators 
