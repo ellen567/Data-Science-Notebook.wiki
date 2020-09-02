@@ -404,7 +404,8 @@ for row in matrix:
 ### Intro to generator expressions
 - use `()` instead of `[]`
 - returns a generator object, **no need to store the entire list in the memory**
-- can be iterated over
+- can be iterated over  
+
 **Print values from generator**
 ```python3
 result = (num for num in range(6))
