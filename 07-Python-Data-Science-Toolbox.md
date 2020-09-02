@@ -343,6 +343,7 @@ print(result2 == powers)
 ```
 ### Using iterators to load large files into memory
 - load data in chunks: `pd.read_csv(filename, chunk_size=)`
+    - each chunk is a DataFrame
 ```python3
 # Initialize an empty dictionary: counts_dict
 counts_dict = {}
@@ -361,3 +362,82 @@ for chunk in pd.read_csv('tweets.csv', chunksize=10):
 print(counts_dict)
 ```
 ## 05 List comprehensions and generators 
+### List comprehensions
+- Collapse for loops for building lists into a single line
+- Components
+    - Iterable
+    - Iterator variable (represent members of iterable)
+    - Output expression
+```python3
+nums = [12, 8, 21, 3, 16]
+new_nums = [num + 1 for num is nums]
+print(new_nums)
+```
+- Nested list comprehension
+```python3
+pairs = [(num1, num2) for num1 in range(0, 2) for num2 in range (6,8) #[(0, 6) ,(0, 7), (1, 6), (1, 7)]
+```
+```python3
+# Create a 5 x 5 matrix using a list of lists: matrix
+matrix = [[col for col in range(5)] for row in range(5)]
+
+# Print the matrix
+for row in matrix:
+    print(row)
+```
+```
+[0, 1, 2, 3, 4]
+[0, 1, 2, 3, 4]
+[0, 1, 2, 3, 4]
+[0, 1, 2, 3, 4]
+[0, 1, 2, 3, 4]
+```
+### Advanced comprehensions
+- Conditionals on the iterable
+    - `[num ** 2 for num in range(10) if num % 2 == 0]`
+- Conditionals on the output expression
+    - `[num ** 2 if num %2 == 0 else 0 for num in range(10)]`
+- Dict comprehensions
+    - create dictionaries, use `()` instead of `[]`
+    - ` pos_neg = {num: -num for num in range(9)}`
+
+### Intro to generator expressions
+- use `()` instead of `[]`
+- returns a generator object, **no need to store the entire list in the memory**
+- can be iterated over
+**Print values from generator**
+```python3
+result = (num for num in range(6))
+for num in result:
+    print(num)
+```
+```
+0
+1
+2
+3
+4
+5
+```
+```python3
+result = (num for num in range(6))
+print(list(result)) # [0, 1, 2, 3, 4, 5]
+```
+```python3
+result = (num for num in range(6))
+print(next(result)) # 0
+print(next(result)) # 1
+```
+**Generator functions**
+- produces generator objects when called
+- Defined `def`
+- Yields a sequence of values instead of returning a single value
+- Generates a value with `yield` keyword
+```python3
+def num_sequence(n):
+    """Generate values from 0 to n."""
+    i = 0
+    while i < n:
+        yield i
+        i += 1
+```
