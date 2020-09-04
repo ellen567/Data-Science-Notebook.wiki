@@ -28,4 +28,4 @@ Welcome to the Data-Science-Notebook wiki!
 02 [Plotting time-series](https://github.com/ellen567/Data-Science-Notebook/wiki/05-02-Plotting-time--series-data)
 03 [Quantitative comparisons and statistical visualizations](https://github.com/ellen567/Data-Science-Notebook/wiki/05-03-Quantitative-comparisons-and-statistical-visualizations)
 04 [Sharing visualizations with others](https://github.com/ellen567/Data-Science-Notebook/wiki/05-04-Sharing-your-visualization-with-others)  
-07 [Python Data Science Toolbox 1&2](https://github.com/ellen567/Data-Science-Notebook/wiki/07-Python-Data-Science-Toolbox)
+7. [Python Data Science Toolbox 1&2](https://github.com/ellen567/Data-Science-Notebook/wiki/07-Python-Data-Science-Toolbox)
