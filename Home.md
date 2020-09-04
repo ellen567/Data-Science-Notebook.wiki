@@ -29,7 +29,7 @@ Welcome to the Data-Science-Notebook wiki!
 03 [Quantitative comparisons and statistical visualizations](https://github.com/ellen567/Data-Science-Notebook/wiki/05-03-Quantitative-comparisons-and-statistical-visualizations)
 04 [Sharing visualizations with others](https://github.com/ellen567/Data-Science-Notebook/wiki/05-04-Sharing-your-visualization-with-others)  
 7. [Python Data Science Toolbox 1&2](https://github.com/ellen567/Data-Science-Notebook/wiki/07-Python-Data-Science-Toolbox)
-8. Intermediate Data Visualization with Seaborn
+8. Intermediate Data Visualization with Seaborn  
 01 [Seaborn Introduction](https://github.com/ellen567/Data-Science-Notebook/wiki/08-01-Seaborn-Introduction)
 02 [Customizing Seaborn Plots](https://github.com/ellen567/Data-Science-Notebook/wiki/08-02-Customizing-Seaborn-Plots)
 03 [Additional Plot Types](https://github.com/ellen567/Data-Science-Notebook/wiki/08-03--Additional-Plot-Types)
