@@ -32,13 +32,14 @@ for key, value in json_data.items():
 - Bunch of code
      - Allows two software programs to communicate with each other
 
-### API requests
+### Connect to APIs : requests
 **the URL**
 - http - making an HTTP request 
 - www.omdbapi.com - querying the OMDB API
-- ?apikey=72bc447a&t=the+social+network
+- `?apikey=72bc447a&t=the+social+network`
      - Query string
      - Return data for a movie with API key 72bc447a & title (t) ‘Hackers’
+     - Described in official documentation
 ```python3
 # Import requests package
 import requests
@@ -55,6 +56,7 @@ print(r.text)  # and actually a json
 
 ### JSON–from the web to Python
 - the response got is actually a JSON
+- `.json()` : built-in JSON decoder
 ```python3
 # Decode the JSON data into a dictionary: json_data
 json_data = r.json()
