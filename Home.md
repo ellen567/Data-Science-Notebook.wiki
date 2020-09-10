@@ -33,4 +33,11 @@ Welcome to the Data-Science-Notebook wiki!
 01 [Seaborn Introduction](https://github.com/ellen567/Data-Science-Notebook/wiki/08-01-Seaborn-Introduction)
 02 [Customizing Seaborn Plots](https://github.com/ellen567/Data-Science-Notebook/wiki/08-02-Customizing-Seaborn-Plots)
 03 [Additional Plot Types](https://github.com/ellen567/Data-Science-Notebook/wiki/08-03--Additional-Plot-Types)
-04 [Creating Plots on Data Aware Grids](https://github.com/ellen567/Data-Science-Notebook/wiki/08-04-Creating-Plots-on-Data-Aware-Grids)
+04 [Creating Plots on Data Aware Grids](https://github.com/ellen567/Data-Science-Notebook/wiki/08-04-Creating-Plots-on-Data-Aware-Grids)  
+9. Introduction to Importing Data in Python  
+01 [Introduction and Flat Files](https://github.com/ellen567/Data-Science-Notebook/wiki/09-01-Introduction-and-Flat-Files)
+02 [Importing data from other file types](https://github.com/ellen567/Data-Science-Notebook/wiki/09-02-Importing-data-from-other-file-types)
+03 [Working with relational databases in Python](https://github.com/ellen567/Data-Science-Notebook/wiki/09-03-Working-with-relational-databases-in-Python)  
+10. Intermediate Importing Data in Python
+01 [Importing data from the Internet](https://github.com/ellen567/Data-Science-Notebook/wiki/10-01-Importing-data-from-the-Internet)
+02 [Interacting with APIs to import data from the web](https://github.com/ellen567/Data-Science-Notebook/wiki/10-02-Interacting-with-APIs-to-import-data-from-the-web)
