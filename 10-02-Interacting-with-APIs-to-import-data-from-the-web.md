@@ -1,3 +1,4 @@
+> Much of the data we'll get from `APIs` are actually packaged in JSON.
 ## Introduction to APIs and JSONs
 ### APIs
 - Application Programming Interface
@@ -25,6 +26,7 @@ for key, value in json_data.items():
     print(key + ':', value)
 ```
 ## APIs and interacting with the world wide web
+
 ### What is an API
 - Set of protocols and routines
 - Bunch of code
