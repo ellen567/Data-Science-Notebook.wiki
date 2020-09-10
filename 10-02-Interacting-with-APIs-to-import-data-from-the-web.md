@@ -8,7 +8,7 @@
 - JavaScript Object Notation
 - Real-time server-to-browser communication
 - Human readable
-- like a pandas dictionary
+- like a Python dictionary
 ### Loading and exploring a JSON
 ```python3
 import json
