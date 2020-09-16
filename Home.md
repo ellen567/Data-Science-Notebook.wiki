@@ -41,3 +41,8 @@ Welcome to the Data-Science-Notebook wiki!
 10. Intermediate Importing Data in Python
 01 [Importing data from the Internet](https://github.com/ellen567/Data-Science-Notebook/wiki/10-01-Importing-data-from-the-Internet)
 02 [Interacting with APIs to import data from the web](https://github.com/ellen567/Data-Science-Notebook/wiki/10-02-Interacting-with-APIs-to-import-data-from-the-web)
+11. Cleaning Data in Python
+01 [Common Data Problems](https://github.com/ellen567/Data-Science-Notebook/wiki/11-01-Common-Data-Problems)
+02 [Text and categorical data problems](https://github.com/ellen567/Data-Science-Notebook/wiki/11-02-Text-and-categorical-data-problems)
+03 [Advanced data problems](https://github.com/ellen567/Data-Science-Notebook/wiki/11-03-Advanced-data-problems)
+04 [Record linkage](https://github.com/ellen567/Data-Science-Notebook/wiki/11-04-Record-linkage)
