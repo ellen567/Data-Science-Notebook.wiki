@@ -84,3 +84,16 @@ airlines['day_week'] = airlines['day'].replace(mappings)
 ```
 
 ## Cleaning text data
+### Common text data problems
+1. Data inconsistency
+   - `+96171679912` or `009817169912`
+2. Fixed length violations
+   - Passwords need to be at least 8 characters
+3. Typos
+- `.str.replace()`: 
+```python3
+# Replace "Dr." with empty string ""
+airlines['full_name'] = airlines['full_name'].str.replace("Dr.","")
+```
+`phones.loc[phones['Phone number'].str.len() < 10, 'Phone number'] = np.nan`
+- regular expressions
