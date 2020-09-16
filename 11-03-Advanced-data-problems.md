@@ -126,6 +126,7 @@ plt.show()
 **Simple approaches:**
 1. Drop missing data : `df.dropna(subset=['CO2'])`
 2. Impute with statistical measures (mean, median, mode..) : `df.fillna({'CO2': df['CO2].mean()})`  
+
 **More complex approaches:**
 1. Imputing using an algorithmic approach 
 2. Impute with machine learning models
