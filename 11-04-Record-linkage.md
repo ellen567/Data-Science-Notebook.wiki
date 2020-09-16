@@ -88,10 +88,10 @@ potential_matches[potential_matches.sum(axis = 1) => 3]
 ## Linking dataframes
 ### Get the indices
 - `.index.get_level_values()`
-```
-### Linking DataFrames
-```python3
 
+### Linking DataFrames
+
+```python3
 # Isolate potential matches with row sum >=3
 matches = potential_matches[potential_matches.sum(axis=1) >= 3]
 
