@@ -80,7 +80,9 @@ comp_cl.string('rest_name', 'rest_name', label='name', threshold = 0.8)
 # Get potential matches and print
 potential_matches = comp_cl.compute(pairs, restaurants, restaurants_new) # same order as pairs
 print(potential_matches)
-
+```
+> Print out `potential_matches`, the columns are the columns being compared, with values being 1 for a match, and 0 for not a match for each pair of rows in your DataFrames. To find potential matches, you need to find rows with more than matching value in a column.
+```python3
 # Find the pairs we want
 potential_matches[potential_matches.sum(axis = 1) => 3]
 ```
