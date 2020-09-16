@@ -38,10 +38,10 @@ Welcome to the Data-Science-Notebook wiki!
 01 [Introduction and Flat Files](https://github.com/ellen567/Data-Science-Notebook/wiki/09-01-Introduction-and-Flat-Files)
 02 [Importing data from other file types](https://github.com/ellen567/Data-Science-Notebook/wiki/09-02-Importing-data-from-other-file-types)
 03 [Working with relational databases in Python](https://github.com/ellen567/Data-Science-Notebook/wiki/09-03-Working-with-relational-databases-in-Python)  
-10. Intermediate Importing Data in Python
+10. Intermediate Importing Data in Python  
 01 [Importing data from the Internet](https://github.com/ellen567/Data-Science-Notebook/wiki/10-01-Importing-data-from-the-Internet)
 02 [Interacting with APIs to import data from the web](https://github.com/ellen567/Data-Science-Notebook/wiki/10-02-Interacting-with-APIs-to-import-data-from-the-web)
-11. Cleaning Data in Python
+11. Cleaning Data in Python  
 01 [Common Data Problems](https://github.com/ellen567/Data-Science-Notebook/wiki/11-01-Common-Data-Problems)
 02 [Text and categorical data problems](https://github.com/ellen567/Data-Science-Notebook/wiki/11-02-Text-and-categorical-data-problems)
 03 [Advanced data problems](https://github.com/ellen567/Data-Science-Notebook/wiki/11-03-Advanced-data-problems)
