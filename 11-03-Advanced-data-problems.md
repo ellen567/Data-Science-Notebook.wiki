@@ -96,13 +96,7 @@ print("Number of inconsistent ages: ", inconsistent_ages.shape[0])
      - Systematic relationship between missing data and other **unobserved** values
      - Missing temperature values for high temperatures
 
-### How to deal with?
-**Simple approaches:**
-1. Drop missing data
-2. Impute with statistical measures (mean, median, mode..)
-More complex approaches:
-1. Imputing using an algorithmic approach 
-2. Impute with machine learning models
+
 
 ```python3
 # Print number of missing values in banking
@@ -128,6 +122,13 @@ plt.show()
 ```
 ![](https://raw.githubusercontent.com/ellen567/picEllen/master/img/1103b.png)
 
+### How to deal with?
+**Simple approaches:**
+1. Drop missing data : `df.dropna(subset=['CO2'])`
+2. Impute with statistical measures (mean, median, mode..) : `df.fillna({'CO2': df['CO2].mean()})`
+More complex approaches:
+1. Imputing using an algorithmic approach 
+2. Impute with machine learning models
 ### Drop missing value and impute missing value
 ```python3
 # Drop missing values of cust_id
