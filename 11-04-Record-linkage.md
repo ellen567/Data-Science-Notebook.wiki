@@ -9,7 +9,7 @@ from fuzzywuzzy import fuzz
 # Compare reeding vs reading
 fuzz.WRatio('Reeding', 'Reading')  
 #86
-```
+
 ### Partial Strings and different ordering
 ```python3
 # Partial string comparison
