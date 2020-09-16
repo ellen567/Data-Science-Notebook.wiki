@@ -128,6 +128,7 @@ plt.show()
 ```
 ![](https://raw.githubusercontent.com/ellen567/picEllen/master/img/1103b.png)
 
+### Drop missing value and impute missing value
 ```python3
 # Drop missing values of cust_id
 banking_fullid = banking.dropna(subset = ['cust_id'])
