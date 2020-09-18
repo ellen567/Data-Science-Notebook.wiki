@@ -45,4 +45,9 @@ Welcome to the Data-Science-Notebook wiki!
 01 [Common Data Problems](https://github.com/ellen567/Data-Science-Notebook/wiki/11-01-Common-Data-Problems)
 02 [Text and categorical data problems](https://github.com/ellen567/Data-Science-Notebook/wiki/11-02-Text-and-categorical-data-problems)
 03 [Advanced data problems](https://github.com/ellen567/Data-Science-Notebook/wiki/11-03-Advanced-data-problems)
-04 [Record linkage](https://github.com/ellen567/Data-Science-Notebook/wiki/11-04-Record-linkage)
+04 [Record linkage](https://github.com/ellen567/Data-Science-Notebook/wiki/11-04-Record-linkage)  
+12. Working with Dates and Times in Python  
+01 [Dates and Calendars](https://github.com/ellen567/Data-Science-Notebook/wiki/12-01--Dates-and-Calendars)
+02 [Combining Dates and Times](https://github.com/ellen567/Data-Science-Notebook/wiki/12-02-Combining-Dates-and-Times)
+03 [Time Zones and Daylight Saving](https://github.com/ellen567/Data-Science-Notebook/wiki/12-03-Time-Zones-and-Daylight-Saving)
+04 [Dates and Times in Pandas](https://github.com/ellen567/Data-Science-Notebook/wiki/12-04-Dates-and-Times-in-Pandas)
