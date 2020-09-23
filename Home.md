@@ -50,4 +50,7 @@ Welcome to the Data-Science-Notebook wiki!
 01 [Dates and Calendars](https://github.com/ellen567/Data-Science-Notebook/wiki/12-01--Dates-and-Calendars)
 02 [Combining Dates and Times](https://github.com/ellen567/Data-Science-Notebook/wiki/12-02-Combining-Dates-and-Times)
 03 [Time Zones and Daylight Saving](https://github.com/ellen567/Data-Science-Notebook/wiki/12-03-Time-Zones-and-Daylight-Saving)
-04 [Dates and Times in Pandas](https://github.com/ellen567/Data-Science-Notebook/wiki/12-04-Dates-and-Times-in-Pandas)
+04 [Dates and Times in Pandas](https://github.com/ellen567/Data-Science-Notebook/wiki/12-04-Dates-and-Times-in-Pandas)  
+13. Writing Functions in Python  
+01 [Best Practice](https://github.com/ellen567/Data-Science-Notebook/wiki/13-01--Best-Practices)
+02 [Context Managers](https://github.com/ellen567/Data-Science-Notebook/wiki/13-02-Context-Managers)
