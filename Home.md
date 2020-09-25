@@ -54,3 +54,4 @@ Welcome to the Data-Science-Notebook wiki!
 13. Writing Functions in Python  
 01 [Best Practice](https://github.com/ellen567/Data-Science-Notebook/wiki/13-01--Best-Practices)
 02 [Context Managers](https://github.com/ellen567/Data-Science-Notebook/wiki/13-02-Context-Managers)
+03 [Decorators](https://github.com/ellen567/Data-Science-Notebook/wiki/13-03-Decorators)
