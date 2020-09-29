@@ -370,7 +370,7 @@ print(counts_dict)
     - Output expression
 ```python3
 nums = [12, 8, 21, 3, 16]
-new_nums = [num + 1 for num is nums]
+new_nums = [num + 1 for num in nums]
 print(new_nums)
 ```
 - Nested list comprehension
