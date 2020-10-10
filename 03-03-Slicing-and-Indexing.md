@@ -6,7 +6,7 @@
 
 **problems**
 - index values are just data
-- index violate "tidy data" principles. index values don't get there own columns
+- index violate "tidy data" principles. index values don't get their own columns
 - need to learn two syntax
 
 ### Subsetting with `.loc[]`
