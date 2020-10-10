@@ -90,7 +90,7 @@ plt.show()
 ![](https://raw.githubusercontent.com/ellen567/picEllen/b6c5e6bfd95599ed2b1fe32364d05941f939303b/img/0304missingdataaf.png)
 
 ## Creating DataFrames
-- [Dictionaries](https://github.com/ellen567/Data-Science-Notebook/wiki/Pandas#build-a-dataframe)
+- [Dictionaries](https://github.com/ellen567/Data-Science-Notebook/wiki/02-02-Pandas#dataframe-from-dictionary)
 - from a list of dictionaries (by row)
 - from a dictionary of list (by column)
 
