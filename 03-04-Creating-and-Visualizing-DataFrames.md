@@ -91,8 +91,8 @@ plt.show()
 
 ## Creating DataFrames
 - [Dictionaries](https://github.com/ellen567/Data-Science-Notebook/wiki/02-02-Pandas#dataframe-from-dictionary)
-- from a list of dictionaries (by row)
-- from a dictionary of list (by column)
+    - from a list of dictionaries (by row)
+    - from a dictionary of list (by column)
 
 ### list of dictionaries
 ```python3
