@@ -78,7 +78,7 @@ Name: weekly_sales, dtype: float64
 - group by to pivot table
 - `dogs.pivot_table(values="weight_kg",index="color")`
 
-```
+```python3
 # Import NumPy as np
 import numpy as np
 
