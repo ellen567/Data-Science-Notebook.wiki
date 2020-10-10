@@ -61,7 +61,7 @@ plt.legend(["conventional", "organic"])
 # Show the plot
 plt.show()
 ```
-![](https://raw.githubusercontent.com/ellen567/picEllen/b6c5e6bfd95599ed2b1fe32364d05941f939303b/img/0304layeringrplot.png)
+![](https://raw.githubusercontent.com/ellen567/picEllen/master/img/0304layeringplot.png)
 ## Missing data
 - `.isna()` : to detect weather each data is missing
 - `.isna().any()` : if there's at least one missing value
