@@ -46,10 +46,10 @@ date_ctry = pd.merge_ordered(gdp, pop, on=['country','date'], fill_method='ffill
 - `direction='forward'`, `direction='nearest'`
 
 ## Selecting data with .query()
--`.query('some selection statement')`
+- `.query('some selection statement')`
 - `stocks.query('nike >= 90')`
 - `stocks.query('nike > 90 and disney < 140')`
-- `stocks_long.query('stock=="disney" or (stock=="nike" and close<90)')
+- `stocks_long.query('stock=="disney" or (stock=="nike" and close<90)')`
 
 ## Reshaping data with .melt()
 - The melt method allow us to unpivot our dataset to long format
