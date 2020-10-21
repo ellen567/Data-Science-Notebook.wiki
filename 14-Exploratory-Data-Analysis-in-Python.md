@@ -186,7 +186,7 @@ results = smf.ols('realinc ~ educ + educ2 + age + age2',data=gss).fit()
 - `results.predict()`
 - Make predictions
 ```python3
- Run a regression model with educ, educ2, age, and age2
+# Run a regression model with educ, educ2, age, and age2
 results = smf.ols('realinc ~ educ + educ2 + age + age2', data=gss).fit()
 
 # Make the DataFrame
