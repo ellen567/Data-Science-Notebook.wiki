@@ -5,7 +5,7 @@
 - If color is important, consider colorblind-friendly options
     - "seaborn-colorblind" or "tableau-colorblind10"
 - If print, use less ink: avoid background like ggplot
-- It it will be printed in black-and-wind, use "grayscale"
+- It it will be printed in black-and-white, use "grayscale"
 
 ## Save visualizations
 - `fig.savefig("xxx.png")` /.jpg(can also change quality=0-100/.svg
