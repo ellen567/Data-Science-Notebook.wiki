@@ -9,7 +9,7 @@
 
 ## Save visualizations
 - `fig.savefig("xxx.png")` /.jpg(can also change quality=0-100/.svg
-- resolution 'fig.savefig("xxx.png", dpi= )`
+- resolution `fig.savefig("xxx.png", dpi= )`
 - size: `fig.set_size_inches([5,3])`
 
 ## Automating figures from data
