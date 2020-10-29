@@ -19,7 +19,7 @@ ax.legend()
 
 plt.show()
 ```
-!()[https://raw.githubusercontent.com/ellen567/picEllen/master/img/0503a.png]
+![](https://raw.githubusercontent.com/ellen567/picEllen/master/img/0503a.png)
 
 ## Histograms
 - `ax.hist(mens_rowing['Height'], label='Rowing', bins=[150, 160, 170, 180, 190, 200, 210], histtype='step')`
