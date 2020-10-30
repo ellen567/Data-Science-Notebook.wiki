@@ -21,7 +21,7 @@
 - Sequential colors = when the data has a consistent range from high to low
     - `sns.palplot(sns.color_palette('Blues', 12))` 由浅到深的蓝色
 - Diverging colors = when both the low and high values are interesting
-    - `sns.palplot(sns.color_palette('BrBG`,12))` 两种不同的颜色 深-浅-深
+    - `sns.palplot(sns.color_palette('BrBG',12))` 两种不同的颜色 深-浅-深
 
 ## Customizing with matplotlib
 ### Using matplotlib `axes`
