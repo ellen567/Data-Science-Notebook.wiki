@@ -157,7 +157,7 @@ _ = plt.ylabel('ECDF')
 plt.show()
 ```
 *Apparently, not the same distribution*
-![](https://raw.githubusercontent.com/ellen567/picEllen/master/img/1502a.png)
+![](https://raw.githubusercontent.com/ellen567/picEllen/master/img/1502.png)
 
 ### Test statistics and p-values
 Test statistic
