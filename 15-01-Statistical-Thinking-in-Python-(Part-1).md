@@ -75,7 +75,7 @@ plt.show()
 - The number r of arrivals of a Poisson process in a given time interval with average rate of ? arrivals per interval in Poisson distributed.
 - Limit of the Binomial distribution for low probability of success & large number of trails (rare events).
 
-## Thinking probabilistically-- Continuous variables
+## 04 Thinking probabilistically-- Continuous variables
 ### Probability density function (PDF)
 - Continuous analog to the PMF
 - Mathematical description of the relative likelihood of observing a value of a continuous variable.
