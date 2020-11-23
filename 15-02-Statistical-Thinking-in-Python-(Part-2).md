@@ -129,7 +129,7 @@ def permutation_sample(data1, data2):
 ```  
 visualizing permutation sampling
 ```python3
-or _ in range(50):
+for _ in range(50):
     # Generate permutation samples
     perm_sample_1, perm_sample_2 = permutation_sample(rain_june, rain_november)
 
@@ -224,3 +224,32 @@ Two sample test
     - The mean of dataset A = The mean of dataset B (but not exactly the same distribution)
 
 ## 04 Hypothesis test examples
+### A/B testing
+- Used by organizations to see if a strategy change gives a better result.
+- Null hypothesis: the test statistic is impervious to the change.
+
+### Test of correlation
+- Posit null hypothesis: the two variables are completely uncorrelated
+- Simulate data assuming null hypothesis is true
+- Use Pearson correlation as test statistic
+- Compute p-value
+> To do so, permute the illiteracy values but leave the fertility values fixed. This simulates the hypothesis that they are totally independent of each other. For each permutation, compute the Pearson correlation coefficient and assess how many of your permutation replicates have a Pearson correlation coefficient greater than the observed one. 
+```python3
+# Compute observed correlation: r_obs
+r_obs = pearson_r(illiteracy, fertility)
+
+# Initialize permutation replicates: perm_replicates
+perm_replicates = np.empty(10000)
+
+# Draw replicates
+for i in range(10000):
+    # Permute illiteracy measurments: illiteracy_permuted
+    illiteracy_permuted = np.random.permutation(illiteracy)
+
+    # Compute Pearson correlation
+    perm_replicates[i] = pearson_r(illiteracy_permuted, fertility)
+
+# Compute p-value: p
+p = np.sum(perm_replicates >= r_obs)/len(perm_replicates)
+print('p-val =', p)
+```
