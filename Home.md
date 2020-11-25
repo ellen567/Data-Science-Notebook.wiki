@@ -54,4 +54,6 @@ Welcome to the Data-Science-Notebook wiki!
 13. Writing Functions in Python  
 01 [Best Practice](https://github.com/ellen567/Data-Science-Notebook/wiki/13-01--Best-Practices)
 02 [Context Managers](https://github.com/ellen567/Data-Science-Notebook/wiki/13-02-Context-Managers)
-03 [Decorators](https://github.com/ellen567/Data-Science-Notebook/wiki/13-03-Decorators)
+03 [Decorators](https://github.com/ellen567/Data-Science-Notebook/wiki/13-03-Decorators)  
+14. [Exploratory Data Analysis in Python](https://github.com/ellen567/Data-Science-Notebook/wiki/14-Exploratory-Data-Analysis-in-Python)  
+15. Statistical Thinking in Python [1](https://github.com/ellen567/Data-Science-Notebook/wiki/15-01-Statistical-Thinking-in-Python-(Part-1))& [2](https://github.com/ellen567/Data-Science-Notebook/wiki/15-02-Statistical-Thinking-in-Python-(Part-2))
