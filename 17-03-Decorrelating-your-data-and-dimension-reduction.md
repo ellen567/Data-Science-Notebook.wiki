@@ -181,7 +181,7 @@ df = pd.DataFrame({'label': labels, 'article': titles})
 print(df.sort_values('label'))
 
 ```
-```python3
+```
       label                                        article
     59      0                                    Adam Levine
     57      0                          Red Hot Chili Peppers
