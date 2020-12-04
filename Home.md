@@ -57,12 +57,12 @@ Welcome to the Data-Science-Notebook wiki!
 03 [Decorators](https://github.com/ellen567/Data-Science-Notebook/wiki/13-03-Decorators)  
 14. [Exploratory Data Analysis in Python](https://github.com/ellen567/Data-Science-Notebook/wiki/14-Exploratory-Data-Analysis-in-Python)  
 15. Statistical Thinking in Python [1](https://github.com/ellen567/Data-Science-Notebook/wiki/15-01-Statistical-Thinking-in-Python-(Part-1))& [2](https://github.com/ellen567/Data-Science-Notebook/wiki/15-02-Statistical-Thinking-in-Python-(Part-2)) 
-16. Supervised Learning with scikit-learn
+16. Supervised Learning with scikit-learn  
 01 [Classification](https://github.com/ellen567/Data-Science-Notebook/wiki/16-01-Classification)
 02 [Regression](https://github.com/ellen567/Data-Science-Notebook/wiki/16-02-Regression)
 03 [Fine tuning your model](https://github.com/ellen567/Data-Science-Notebook/wiki/16-03-Fine-tuning-your-model)
 04 [Preprocessing and pipeline](https://github.com/ellen567/Data-Science-Notebook/wiki/16-04-Preprocessing-and-pipelines)
-17. Unsupervised learning in Python
+17. Unsupervised learning in Python  
 01 [Clustering for dataset exploration](https://github.com/ellen567/Data-Science-Notebook/wiki/17-01-Clustering-for-dataset-exploration)
 02 [Visualization with hierarchical clustering and t-SNE](https://github.com/ellen567/Data-Science-Notebook/wiki/17-02-Visualization-with-hierarchical-clustering-and-t-SNE)
 03 [Decorrelating data and dimension reduction](https://github.com/ellen567/Data-Science-Notebook/wiki/17-03-Decorrelating-your-data-and-dimension-reduction)
