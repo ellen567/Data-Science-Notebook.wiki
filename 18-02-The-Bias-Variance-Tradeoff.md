@@ -84,7 +84,7 @@ print('Train RMSE: {:.2f}'.format(RMSE_train)) # Train RMSE: 5.15
 - N classifiers make predictions : P1 - Pn
 - Meta-model prediction: hard voting
 
-
+### Example
 - Define the ensemble
 ```python3
 # Set seed for reproducibility
