@@ -125,7 +125,8 @@ for clf_name, clf in classifiers:
  Classification Tree : 0.730
 ```
 - Better performance with a Voting Classifier
-```pyhton3
+
+```python3
 # Import VotingClassifier from sklearn.ensemble
 from sklearn.ensemble import VotingClassifier
 
