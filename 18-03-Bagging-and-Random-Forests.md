@@ -131,4 +131,4 @@ plt.title('Features Importances')
 plt.show()
 ```
 
-![](https://github.com/ellen567/picEllen/blob/master/img/1803.png)
+![](https://raw.githubusercontent.com/ellen567/picEllen/master/img/1803.png)
