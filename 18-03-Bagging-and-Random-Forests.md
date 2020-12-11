@@ -130,4 +130,5 @@ importances_sorted.plot(kind='barh', color='lightgreen')
 plt.title('Features Importances')
 plt.show()
 ```
-![](https://raw.githubusercontent.com/ellen567/picEllen/master/img/1803.png)
+
+![](https://github.com/ellen567/picEllen/blob/master/img/1803.png)
