@@ -87,7 +87,7 @@ print('Test set accuracy: {:.3f}, OOB accuracy: {:.3f}'.format(acc_test, acc_oob
 - `RandomForestClassifier` & `RandomForestRegressor`
 
 ### Feature Importance
-- accessed using the attribute: `feature_importance_
+- accessed using the attribute: `feature_importance_`
 
 ### Example
 - Train an RF regressor
