@@ -67,3 +67,9 @@ Welcome to the Data-Science-Notebook wiki!
 02 [Visualization with hierarchical clustering and t-SNE](https://github.com/ellen567/Data-Science-Notebook/wiki/17-02-Visualization-with-hierarchical-clustering-and-t-SNE)
 03 [Decorrelating data and dimension reduction](https://github.com/ellen567/Data-Science-Notebook/wiki/17-03-Decorrelating-your-data-and-dimension-reduction)
 04 [Discovering interpretable features , NMF](https://github.com/ellen567/Data-Science-Notebook/wiki/17-04-Discovering-interpretable-features)
+18. Machine learning with Tree-based Models  
+01 [Classification And Regression Tree](https://github.com/ellen567/Data-Science-Notebook/wiki/18-01-Classification-And-Regression-Tree)
+02 [The Bias-Variance Tradeoff](https://github.com/ellen567/Data-Science-Notebook/wiki/18-02-The-Bias-Variance-Tradeoff)
+03 [Bagging and Random Forest](https://github.com/ellen567/Data-Science-Notebook/wiki/18-03-Bagging-and-Random-Forests)
+04 [Boosting](https://github.com/ellen567/Data-Science-Notebook/wiki/18-04-Boosting)
+05 [Model Tuning](https://github.com/ellen567/Data-Science-Notebook/wiki/18-05-Model-Tuning)
