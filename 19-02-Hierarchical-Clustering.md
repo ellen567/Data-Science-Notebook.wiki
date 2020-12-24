@@ -65,7 +65,7 @@ sns.scatterplot(x='x',
 ```python3
 from scipy.cluster.hierarchy import dendrogram
 ```
-```
+```python
 Z = linkage(df[['x_whiten','y_whiten']],
             method='ward',
             metric='euclidean')
