@@ -1,6 +1,6 @@
-- (Agglomerative) Hierarchical Clustering  
-     - A “bottom-up” approach: each observation starts in its own cluster, and pairs of clusters are merged as one moves up the hierarchy.
-     - How does it work?
+(*Agglomerative*) Hierarchical Clustering  
+ - A “bottom-up” approach: each observation starts in its own cluster, and pairs of clusters are merged as one moves up the hierarchy.
+ - How does it work?
      1. Make each data point a single-point cluster → forms N clusters
      2. Take the two closest data points and make them one cluster → forms N-1 clusters
      3. Take the two closest clusters and make them one cluster → Forms N-2 clusters.
